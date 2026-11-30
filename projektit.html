@@ -1,0 +1,393 @@
+
+
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Projektit | Kristiinan luova studio</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- Oma CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigaatio -->
+  <nav class="navbar navbar-expand-lg navbar-dark studio-navbar">
+    <div class="container">
+
+      <a class="navbar-brand studio-brand" href="index.html" aria-label="Kristiinan luova studio – etusivu">
+        <img class="studio-logo" src="logo-kr.png" alt="">
+        <span class="studio-brand-name">Kristiinan luova studio</span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#paavalikko"
+        aria-controls="paavalikko"
+        aria-expanded="false"
+        aria-label="Avaa tai sulje navigaatio">
+
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="paavalikko">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Etusivu</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="palvelut.html">Palvelut ja hinnasto</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="projektit.html">
+              Projektit
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="tietoa.html">Tietoa</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="yhteys.html">Yhteys</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Sivun esittely -->
+  <header class="page-intro py-5 mb-4 text-center">
+    <div class="container">
+      <h1>Projektit ja inspiraatio</h1>
+
+      <p class="lead">
+        Tutustu luoviin projekteihin, digitaalisiin palveluihin
+        ja visuaalisiin kokeiluihin.
+      </p>
+
+      <p>
+        Jokainen projekti alkaa ideasta. Tavoitteena on luoda
+        selkeitä, toimivia ja visuaalisesti kiinnostavia digitaalisia kokemuksia.
+      </p>
+    </div>
+  </header>
+
+
+  <!-- Bootstrap-kuvakaruselli -->
+  <section class="container pb-5">
+
+    <h2 class="text-center mb-4">Projektit esittelyssä</h2>
+
+    <div
+      id="projektiCarousel"
+      class="carousel slide"
+      data-bs-ride="carousel"
+      data-bs-interval="5000">
+
+      <!-- Karusellin ilmaisimet -->
+      <div class="carousel-indicators">
+
+        <button
+          type="button"
+          data-bs-target="#projektiCarousel"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Projekti 1">
+        </button>
+
+        <button
+          type="button"
+          data-bs-target="#projektiCarousel"
+          data-bs-slide-to="1"
+          aria-label="Projekti 2">
+        </button>
+
+        <button
+          type="button"
+          data-bs-target="#projektiCarousel"
+          data-bs-slide-to="2"
+          aria-label="Projekti 3">
+        </button>
+
+      </div>
+
+
+      <!-- Karusellin kuvat -->
+      <div class="carousel-inner rounded-3">
+
+        <!-- KUVA 1: Vaihda omaan kuvaasi -->
+        <div class="carousel-item active">
+
+          <img
+            src="https://placehold.co/1200x600/e9dff2/352345?text=Web+Design+Project"
+            class="d-block w-100 project-carousel-image"
+            alt="Havainnekuva verkkosivusuunnitteluprojektista"
+            width="1200"
+            height="600">
+
+          <div class="carousel-caption">
+            <div class="project-caption-panel">
+              <h3 class="h5">Verkkosivusuunnittelu</h3>
+              <p class="mb-0">
+                Selkeitä ja visuaalisesti kiinnostavia verkkosivustoja.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+
+        <!-- KUVA 2: Vaihda omaan kuvaasi -->
+        <div class="carousel-item">
+
+          <img
+            src="https://placehold.co/1200x600/eadff0/352345?text=UI+UX+Design"
+            class="d-block w-100 project-carousel-image"
+            alt="Havainnekuva käyttöliittymäsuunnittelusta"
+            width="1200"
+            height="600">
+
+          <div class="carousel-caption">
+            <div class="project-caption-panel">
+              <h3 class="h5">UI/UX-suunnittelu</h3>
+              <p class="mb-0">
+                Käyttäjäystävällisiä digitaalisia palveluita.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+
+        <!-- KUVA 3: Vaihda omaan kuvaasi -->
+        <div class="carousel-item">
+
+          <img
+            src="https://placehold.co/1200x600/e6d9ef/352345?text=Visual+Design"
+            class="d-block w-100 project-carousel-image"
+            alt="Havainnekuva graafisesta suunnittelusta"
+            width="1200"
+            height="600">
+
+          <div class="carousel-caption">
+            <div class="project-caption-panel">
+              <h3 class="h5">Visuaalinen suunnittelu</h3>
+              <p class="mb-0">
+                Värit, typografia ja yhtenäiset visuaaliset ilmeet.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Edellinen-painike -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#projektiCarousel"
+        data-bs-slide="prev"
+        aria-label="Edellinen projekti">
+
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+
+
+      <!-- Seuraava-painike -->
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#projektiCarousel"
+        data-bs-slide="next"
+        aria-label="Seuraava projekti">
+
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- Projektigalleria -->
+  <section class="project-section py-5">
+
+    <div class="container">
+
+      <h2 class="text-center mb-3">Tutustu projekteihin</h2>
+
+      <p class="text-center mb-5">
+        Alla on esimerkkejä erilaisista luovista projekteista.
+        Voit lisätä tähän omia töitäsi ja projektiesittelyjäsi.
+      </p>
+
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+
+        <!-- PROJEKTI 1 -->
+        <div class="col">
+
+          <article class="card h-100">
+
+            <!-- LISÄÄ OMA PROJEKTIKUVASI TÄHÄN -->
+            <img
+              src="https://placehold.co/600x360/e9dff2/352345?text=Website"
+              class="card-img-top"
+              alt="Verkkosivuprojektin esittelykuva"
+              width="600"
+              height="360">
+
+            <div class="card-body d-flex flex-column">
+
+              <h3 class="card-title h5">Verkkosivuprojekti</h3>
+
+              <p class="card-text">
+                Modernin ja responsiivisen verkkosivuston suunnittelu.
+                Projektissa yhdistyvät selkeä rakenne, visuaalisuus
+                ja helppokäyttöisyys.
+              </p>
+
+              <a href="yhteys.html"
+                 class="btn btn-outline-dark mt-auto align-self-start">
+                Kysy lisää
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <!-- PROJEKTI 2 -->
+        <div class="col">
+
+          <article class="card h-100">
+
+            <!-- LISÄÄ OMA PROJEKTIKUVASI TÄHÄN -->
+            <img
+              src="https://placehold.co/600x360/eadff0/352345?text=Mobile+App"
+              class="card-img-top"
+              alt="Mobiilisovelluksen suunnittelun esittelykuva"
+              width="600"
+              height="360">
+
+            <div class="card-body d-flex flex-column">
+
+              <h3 class="card-title h5">Mobiilisovelluksen konsepti</h3>
+
+              <p class="card-text">
+                Käyttäjälähtöinen sovellusidea, jossa keskitytään
+                selkeään käyttöliittymään ja miellyttävään käyttökokemukseen.
+              </p>
+
+              <a href="yhteys.html"
+                 class="btn btn-outline-dark mt-auto align-self-start">
+                Kysy lisää
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <!-- PROJEKTI 3 -->
+        <div class="col">
+
+          <article class="card h-100">
+
+            <!-- LISÄÄ OMA PROJEKTIKUVASI TÄHÄN -->
+            <img
+              src="https://placehold.co/600x360/e6d9ef/352345?text=Graphic+Design"
+              class="card-img-top"
+              alt="Graafisen suunnittelun esittelykuva"
+              width="600"
+              height="360">
+
+            <div class="card-body d-flex flex-column">
+
+              <h3 class="card-title h5">Visuaalinen ilme</h3>
+
+              <p class="card-text">
+                Yhtenäisen visuaalisen ilmeen suunnittelu.
+                Värimaailma, typografia ja graafiset elementit
+                tukevat projektin kokonaisuutta.
+              </p>
+
+              <a href="yhteys.html"
+                 class="btn btn-outline-dark mt-auto align-self-start">
+                Kysy lisää
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Sivun lopetus -->
+  <section class="container text-center py-5">
+
+    <h2>Onko sinulla uusi projekti mielessä?</h2>
+
+    <p>
+      Ota yhteyttä, niin suunnitellaan yhdessä jotain uutta.
+    </p>
+
+    <a href="yhteys.html" class="btn btn-primary">
+      Ota yhteyttä
+    </a>
+
+  </section>
+
+
+  <!-- Alatunniste -->
+  <footer class="studio-navbar text-white text-center py-4">
+
+    <div class="container">
+      <p class="mb-0">
+        &copy; 2026 Kristiinan luova studio
+      </p>
+    </div>
+
+  </footer>
+
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Oma JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>

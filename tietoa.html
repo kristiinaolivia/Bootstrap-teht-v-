@@ -1,0 +1,370 @@
+
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Tietoa | Kristiinan luova studio</title>
+  <meta
+    name="description"
+    content="Tutustu Kristiinan luovaan studioon, sen arvoihin ja digitaaliseen suunnitteluun."
+  >
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Studion yhteinen CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigaatio -->
+  <nav class="navbar navbar-expand-lg navbar-dark studio-navbar">
+    <div class="container">
+      <a class="navbar-brand studio-brand" href="index.html" aria-label="Kristiinan luova studio – etusivu">
+        <img class="studio-logo" src="logo-kr.png" alt="">
+        <span class="studio-brand-name">Kristiinan luova studio</span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#paavalikko"
+        aria-controls="paavalikko"
+        aria-expanded="false"
+        aria-label="Avaa tai sulje navigaatio"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="paavalikko">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Etusivu</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="palvelut.html">
+              Palvelut ja hinnasto
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="projektit.html">
+              Projektit
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active"
+               aria-current="page"
+               href="tietoa.html">
+              Tietoa
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="yhteys.html">
+              Yhteys
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Sivun esittely -->
+    <header class="page-intro py-5 mb-4 text-center">
+      <div class="container">
+        <p class="text-uppercase small">Luovuutta ja digitaalisuutta</p>
+        <h1>Tietoa Kristiinan luovasta studiosta</h1>
+        <p class="lead mx-auto">
+          Yhdistän visuaalista suunnittelua, käytettävyyttä
+          ja teknistä toteutusta toimiviksi digitaalisiksi kokemuksiksi.
+        </p>
+      </div>
+    </header>
+
+    <!-- Bootstrap-kuvakaruselli -->
+    <section class="container pb-5"
+             aria-labelledby="karuselli-otsikko">
+
+      <h2 id="karuselli-otsikko" class="mb-3">
+        Inspiraatiota ja suunnittelua
+      </h2>
+
+      <p class="mb-4">
+        Tutustu luovan työn eri vaiheisiin vaihtamalla kuvia.
+      </p>
+
+      <div
+        id="studioCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+        data-bs-interval="5000"
+      >
+
+        <!-- Karusellin ilmaisimet -->
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#studioCarousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Näytä kuva 1: verkkosivusuunnittelu"
+          ></button>
+
+          <button
+            type="button"
+            data-bs-target="#studioCarousel"
+            data-bs-slide-to="1"
+            aria-label="Näytä kuva 2: käyttöliittymäsuunnittelu"
+          ></button>
+
+          <button
+            type="button"
+            data-bs-target="#studioCarousel"
+            data-bs-slide-to="2"
+            aria-label="Näytä kuva 3: visuaalinen suunnittelu"
+          ></button>
+        </div>
+
+        <!-- Karusellin kuvat -->
+        <div class="carousel-inner rounded-3">
+
+          <!-- Ensimmäinen kuva -->
+          <div class="carousel-item active">
+            <img
+              src="https://placehold.co/1200x600/e9dff2/352345?text=Web+Design"
+              class="d-block w-100 carousel-image"
+              alt="Havainnekuva verkkosivujen visuaalisesta suunnittelusta"
+              width="1200"
+              height="600"
+            >
+
+            <div class="carousel-caption">
+              <div class="carousel-caption-panel">
+                <h3 class="h5">Verkkosivusuunnittelu</h3>
+                <p class="mb-0">
+                  Selkeitä ja responsiivisia digitaalisia palveluita.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Toinen kuva -->
+          <div class="carousel-item">
+            <img
+              src="https://placehold.co/1200x600/dedcf5/352345?text=UI+UX+Design"
+              class="d-block w-100 carousel-image"
+              alt="Havainnekuva käyttöliittymän suunnittelusta"
+              width="1200"
+              height="600"
+            >
+
+            <div class="carousel-caption">
+              <div class="carousel-caption-panel">
+                <h3 class="h5">UI/UX-suunnittelu</h3>
+                <p class="mb-0">
+                  Käyttäjän tarpeet huomioivia käyttöliittymiä.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolmas kuva -->
+          <div class="carousel-item">
+            <img
+              src="https://placehold.co/1200x600/f3e3e8/352345?text=Visual+Design"
+              class="d-block w-100 carousel-image"
+              alt="Havainnekuva värien ja visuaalisen ilmeen suunnittelusta"
+              width="1200"
+              height="600"
+            >
+
+            <div class="carousel-caption">
+              <div class="carousel-caption-panel">
+                <h3 class="h5">Visuaalinen ilme</h3>
+                <p class="mb-0">
+                  Värit, typografia ja yhtenäinen tyyli.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Edellinen kuva -->
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#studioCarousel"
+          data-bs-slide="prev"
+          aria-label="Edellinen kuva"
+        >
+          <span class="carousel-control-prev-icon"
+                aria-hidden="true"></span>
+        </button>
+
+        <!-- Seuraava kuva -->
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#studioCarousel"
+          data-bs-slide="next"
+          aria-label="Seuraava kuva"
+        >
+          <span class="carousel-control-next-icon"
+                aria-hidden="true"></span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Tietoa studiosta -->
+    <section class="project-section py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+
+          <div class="col-md-6">
+            <h2>Luova työ yhdistää muodon ja toimivuuden</h2>
+          </div>
+
+          <div class="col-md-6">
+            <p>
+              Kristiinan luova studio keskittyy digitaalisten
+              palveluiden, verkkosivujen ja visuaalisten
+              kokonaisuuksien suunnitteluun.
+            </p>
+            <p class="mb-0">
+              Tavoitteena on tehdä digitaalisista palveluista
+              selkeitä, saavutettavia ja miellyttäviä käyttää.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+<section class="container py-5" id="tyoskentely">
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <h2 class="text-center mb-3">Usein kysyttyä</h2>
+      <p class="text-center mb-4">
+        Tutustu studion työskentelytapaan ja digitaalisten palveluiden suunnitteluun.
+      </p>
+
+      <div class="accordion" id="studioAccordion">
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingOne">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne">
+              Miten verkkosivuprojekti etenee?
+            </button>
+          </h3>
+
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            aria-labelledby="headingOne"
+            data-bs-parent="#studioAccordion">
+            <div class="accordion-body">
+              Projekti alkaa asiakkaan tarpeiden ja tavoitteiden kartoittamisella.
+              Sen jälkeen suunnitellaan sivuston rakenne ja visuaalinen ilme,
+              toteutetaan sivut ja testataan niiden toimivuus eri laitteilla.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingTwo">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo">
+              Mitä työkaluja suunnittelussa käytetään?
+            </button>
+          </h3>
+
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            aria-labelledby="headingTwo"
+            data-bs-parent="#studioAccordion">
+            <div class="accordion-body">
+              Työkalut valitaan projektin tarpeiden mukaan.
+              Suunnittelussa voidaan hyödyntää esimerkiksi Figmaa,
+              ja verkkosivujen toteutuksessa HTML:ää, CSS:ää,
+              JavaScriptiä ja Bootstrapia.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header" id="headingThree">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+              aria-expanded="false"
+              aria-controls="collapseThree">
+              Miksi responsiivisuus ja saavutettavuus ovat tärkeitä?
+            </button>
+          </h3>
+
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            aria-labelledby="headingThree"
+            data-bs-parent="#studioAccordion">
+            <div class="accordion-body">
+              Responsiivinen sivusto mukautuu erilaisiin näyttökokoihin,
+              kuten puhelimiin ja tietokoneisiin. Saavutettavuudessa
+              huomioidaan esimerkiksi selkeä rakenne, luettavuus,
+              näppäimistökäyttö ja riittävät värikontrastit.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer class="studio-navbar text-white text-center py-4">
+    <p class="mb-0">Kristiinan luova studio &copy; 2026</p>
+  </footer>
+
+  <!-- Bootstrap JavaScript: tarvitaan karusellin toimintaan -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  ></script>
+
+  <!-- Oma JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>

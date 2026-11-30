@@ -1,0 +1,171 @@
+
+/* Sivuston yleiset tyylit */
+html {
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #292735;
+  line-height: 1.6;
+}
+
+/* Pääotsikot */
+h1,
+h2 {
+  color: #352345;
+}
+
+/* Osioiden väli */
+section {
+  scroll-margin-top: 1rem;
+}
+
+
+/* Kristiinan luovan studion värit */
+.studio-navbar {
+  background-color: #30263d;
+}
+
+nav.studio-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+/* Yhteyssivun kortit ja painike käyttävät studion violettia väripalettia. */
+.contact-card {
+  background-color: #f7f2fa;
+  border-color: #e6d9ef;
+}
+
+.contact-card .card-link {
+  color: #68458b;
+}
+
+.btn-primary {
+  --bs-btn-bg: #68458b;
+  --bs-btn-border-color: #68458b;
+  --bs-btn-hover-bg: #51366f;
+  --bs-btn-hover-border-color: #51366f;
+  --bs-btn-active-bg: #422c5b;
+  --bs-btn-active-border-color: #422c5b;
+}
+
+/* Navigaation logo ja bränditeksti */
+.studio-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.studio-logo {
+  display: block;
+  height: 3.75rem;
+  width: auto;
+  background-color: #261c30;
+  background-image: radial-gradient(ellipse at center, #45304b, #261c30);
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px #86668a;
+}
+
+@media (max-width: 767.98px) {
+  .studio-brand-name {
+    display: none;
+  }
+}
+
+/* Sivujen esittelyosioiden tausta */
+.page-intro {
+  background: #f7f2fa url("header-tausta.png") center / cover no-repeat;
+}
+
+/* Palveluhinnasto */
+.service-table {
+  --bs-table-striped-bg: #f7f2fa;
+}
+
+.service-table thead {
+  --bs-table-bg: #e6d9ef;
+  --bs-table-color: #352345;
+}
+
+/* Projektiosion tausta */
+.project-section {
+  background-color: #faf7fc;
+}
+
+/* Korttien kuvat */
+.card-img-top {
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+}
+
+/* Kevyt hover-efekti hiirellä */
+.card {
+  transition: transform 0.2s ease;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* Vähennetään liikettä, jos käyttäjä niin toivoo */
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
+
+
+/* Tietoa-sivun kuvakaruselli */
+.carousel-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+/* Kuvatekstin tausta ja luettavuus */
+.carousel-caption-panel {
+  background-color: rgba(48, 38, 61, 0.9);
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+}
+
+/* Pienemmät kuvatekstit mobiilissa */
+@media (max-width: 575.98px) {
+  .carousel-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .carousel-caption {
+    left: 12%;
+    right: 12%;
+    bottom: 1.5rem;
+  }
+
+  .carousel-caption-panel {
+    padding: 0.4rem 0.5rem;
+  }
+
+  .carousel-caption-panel h3 {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .carousel-caption-panel p {
+    font-size: 0.75rem;
+  }
+}
+
+/* Liikkeen vähentämistä suosivat käyttäjät */
+@media (prefers-reduced-motion: reduce) {
+  .carousel-fade .carousel-item {
+    transition: none;
+  }
+}
