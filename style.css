@@ -102,6 +102,27 @@ nav.studio-navbar {
   object-fit: cover;
 }
 
+/* Etusivun projektipoimintojen laventelisävy */
+.project-card-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--bs-card-inner-border-radius) var(--bs-card-inner-border-radius) 0 0;
+}
+
+.project-card-image .card-img-top {
+  display: block;
+}
+
+.project-card-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #bf9fe8;
+  opacity: 0.32;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
 /* Kevyt hover-efekti hiirellä */
 .card {
   transition: transform 0.2s ease;
@@ -111,11 +132,16 @@ nav.studio-navbar {
   .card:hover {
     transform: translateY(-4px);
   }
+
+  .card:hover .project-card-image::after {
+    opacity: 0;
+  }
 }
 
 /* Vähennetään liikettä, jos käyttäjä niin toivoo */
 @media (prefers-reduced-motion: reduce) {
-  .card {
+  .card,
+  .project-card-image::after {
     transition: none;
   }
 }
