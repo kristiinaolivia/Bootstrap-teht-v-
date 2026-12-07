@@ -93,16 +93,42 @@
       </div>
     </header>
 
+    <!-- Tietoa studiosta -->
+    <section class="project-section about-profile-section py-5 mb-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <h2>Luova työ yhdistää muodon ja toimivuuden</h2>
+            <p>
+              Suunnittelen digitaalisia palveluita ja verkkosivuja,
+              joissa visuaalinen ilme tukee selkeää käyttökokemusta.
+            </p>
+            <p class="mb-0">
+              Tavoitteena on tehdä palveluista saavutettavia,
+              responsiivisia ja miellyttäviä käyttää.
+            </p>
+          </div>
+          <div class="col-md-6">
+            <!-- Korvaa paikkamerkki myöhemmin omalla muotokuvallasi. -->
+            <div class="about-image-placeholder" role="img"
+                 aria-label="Paikka Kristiinan omalle esittelykuvalle">
+              <span>Lisää tähän oma esittelykuvasi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Bootstrap-kuvakaruselli -->
-    <section class="container pb-5"
+    <section class="container about-carousel-section pb-5"
              aria-labelledby="karuselli-otsikko">
 
       <h2 id="karuselli-otsikko" class="mb-3">
-        Inspiraatiota ja suunnittelua
+        Minä tekijänä
       </h2>
 
       <p class="mb-4">
-        Tutustu luovan työn eri vaiheisiin vaihtamalla kuvia.
+        Tutustu työskentelytapaani ja siihen, mikä ohjaa suunnitteluani.
       </p>
 
       <div
@@ -120,21 +146,21 @@
             data-bs-slide-to="0"
             class="active"
             aria-current="true"
-            aria-label="Näytä kuva 1: verkkosivusuunnittelu"
+            aria-label="Näytä kuva 1: luova työskentely"
           ></button>
 
           <button
             type="button"
             data-bs-target="#studioCarousel"
             data-bs-slide-to="1"
-            aria-label="Näytä kuva 2: käyttöliittymäsuunnittelu"
+            aria-label="Näytä kuva 2: käyttäjälähtöinen suunnittelu"
           ></button>
 
           <button
             type="button"
             data-bs-target="#studioCarousel"
             data-bs-slide-to="2"
-            aria-label="Näytä kuva 3: visuaalinen suunnittelu"
+            aria-label="Näytä kuva 3: ideasta toteutukseen"
           ></button>
         </div>
 
@@ -144,18 +170,18 @@
           <!-- Ensimmäinen kuva -->
           <div class="carousel-item active">
             <img
-              src="https://placehold.co/1200x600/e9dff2/352345?text=Web+Design"
+              src="projekti-visuaalinen-ilme.png"
               class="d-block w-100 carousel-image"
-              alt="Havainnekuva verkkosivujen visuaalisesta suunnittelusta"
-              width="1200"
-              height="600"
+              alt="Väripaletti ja visuaalisen ilmeen suunnittelunäytteitä"
+              width="1536"
+              height="1024"
             >
 
             <div class="carousel-caption">
               <div class="carousel-caption-panel">
-                <h3 class="h5">Verkkosivusuunnittelu</h3>
+                <h3 class="h5">Luova työskentely</h3>
                 <p class="mb-0">
-                  Selkeitä ja responsiivisia digitaalisia palveluita.
+                  Värit, muodot ja uudet näkökulmat tekevät jokaisesta projektista omanlaisensa.
                 </p>
               </div>
             </div>
@@ -164,18 +190,18 @@
           <!-- Toinen kuva -->
           <div class="carousel-item">
             <img
-              src="https://placehold.co/1200x600/dedcf5/352345?text=UI+UX+Design"
+              src="ui-ux-suunnittelu.png"
               class="d-block w-100 carousel-image"
-              alt="Havainnekuva käyttöliittymän suunnittelusta"
-              width="1200"
-              height="600"
+              alt="Tabletti ja puhelin UI/UX-luonnoksineen sekä käyttäjäpolkua kuvaava kaavio"
+              width="1536"
+              height="1024"
             >
 
             <div class="carousel-caption">
               <div class="carousel-caption-panel">
-                <h3 class="h5">UI/UX-suunnittelu</h3>
+                <h3 class="h5">Käyttäjälähtöinen suunnittelu</h3>
                 <p class="mb-0">
-                  Käyttäjän tarpeet huomioivia käyttöliittymiä.
+                  Käyttäjän tarpeet, selkeys ja saavutettavuus ohjaavat suunnittelua.
                 </p>
               </div>
             </div>
@@ -184,18 +210,18 @@
           <!-- Kolmas kuva -->
           <div class="carousel-item">
             <img
-              src="https://placehold.co/1200x600/f3e3e8/352345?text=Visual+Design"
+              src="projekti-verkkosivut.png"
               class="d-block w-100 carousel-image"
-              alt="Havainnekuva värien ja visuaalisen ilmeen suunnittelusta"
-              width="1200"
-              height="600"
+              alt="Kannettava tietokone ja puhelin responsiivisen verkkosivuston näkymillä"
+              width="1536"
+              height="1024"
             >
 
             <div class="carousel-caption">
               <div class="carousel-caption-panel">
-                <h3 class="h5">Visuaalinen ilme</h3>
+                <h3 class="h5">Ideasta toimivaksi</h3>
                 <p class="mb-0">
-                  Värit, typografia ja yhtenäinen tyyli.
+                  Yhdistän visuaalisen suunnittelun responsiiviseen verkkototeutukseen.
                 </p>
               </div>
             </div>
@@ -229,32 +255,6 @@
 
       </div>
     </section>
-
-    <!-- Tietoa studiosta -->
-    <section class="project-section py-5">
-      <div class="container">
-        <div class="row g-4 align-items-center">
-
-          <div class="col-md-6">
-            <h2>Luova työ yhdistää muodon ja toimivuuden</h2>
-          </div>
-
-          <div class="col-md-6">
-            <p>
-              Kristiinan luova studio keskittyy digitaalisten
-              palveluiden, verkkosivujen ja visuaalisten
-              kokonaisuuksien suunnitteluun.
-            </p>
-            <p class="mb-0">
-              Tavoitteena on tehdä digitaalisista palveluista
-              selkeitä, saavutettavia ja miellyttäviä käyttää.
-            </p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
 
 <section class="container py-5" id="tyoskentely">
   <div class="row justify-content-center">
