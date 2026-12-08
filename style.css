@@ -122,6 +122,12 @@ nav.studio-navbar {
   aspect-ratio: auto;
 }
 
+/* Palvelusivun korttikuvat säilyttävät kuvasuhteensa eri leveyksillä. */
+.project-section .service-projects .card-img-top {
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+
 /* Etusivun projektipoimintojen laventelisävy */
 .project-card-image {
   position: relative;
